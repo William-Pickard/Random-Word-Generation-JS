@@ -21,13 +21,15 @@ function getRandomWord() {
   return words[index];
 }
 
+wordDisplay.textContent = getRandomWord();
+
 generateBtn.addEventListener("click", () => {
   wordDisplay.textContent = getRandomWord();
 });
 
 copyBtn.addEventListener("click", () => {
   const word = wordDisplay.textContent;
-  if (!word || word === "press generate") return;
+  if (!word) return;
 
   navigator.clipboard.writeText(word).then(() => {
     toast.classList.remove("hidden");
