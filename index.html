@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Word Generator</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="grain-overlay"></div>
+
+  <main class="container">
+    <h1 class="title">Random <span class="accent">Word</span> Generator</h1>
+    <p class="subtitle">Click the button to generate a random word</p>
+
+    <div class="card">
+      <div id="word-display" class="word-display">press generate</div>
+    </div>
+
+    <div class="controls">
+      <button id="generate-btn" class="btn btn-primary">Generate</button>
+      <button id="copy-btn" class="btn btn-secondary">Copy</button>
+    </div>
+
+    <div id="toast" class="toast hidden">Copied!</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
